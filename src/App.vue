@@ -1,9 +1,7 @@
 <template>
   <nav class="navbar">
     <div class="nav-container">
-      <router-link to="/" class="nav-link">Login</router-link>
-      <router-link to="/home" class="nav-link">Home</router-link>
-      <router-link to="/about" class="nav-link">About</router-link>
+     
     </div>
   </nav>
 

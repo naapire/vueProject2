@@ -25,7 +25,7 @@ function deleteExpense(i) {
 </script>
 
 <template>
-  <div class="budget-container">
+  <div class="budget-contain">
     <h2 class="budget-title">Budget Tracker</h2>
     <div class="input-group">
       <input v-model="state.need" placeholder="Expense" class="budget-input" @keyup.enter="addExpense" />
@@ -47,57 +47,53 @@ function deleteExpense(i) {
 </template>
 
 <style scoped>
-.budget-container {
-  max-width: 500px;
-  margin: 20px auto;
-  padding: 20px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  border-radius: 10px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+.budget-contain {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  font-family: system-ui, sans-serif;
 }
 
 .budget-title {
-  color: white;
   text-align: center;
   margin-bottom: 20px;
-  font-size: 28px;
+  font-size: 24px;
+  color: #333;
 }
 
 .input-group {
   display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
+  gap: 8px;
+  margin-bottom: 16px;
 }
 
 .budget-input {
   flex: 1;
-  padding: 12px;
-  border: none;
-  border-radius: 5px;
-  font-size: 16px;
-  background: rgba(255, 255, 255, 0.9);
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
 }
 
 .budget-input:focus {
   outline: none;
-  background: white;
-  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+  border-color: #6366f1;
 }
 
 .add-btn {
-  padding: 12px 20px;
-  background: white;
-  color: #667eea;
+  padding: 10px 14px;
+  background: #f16363;
+  color: white;
   border: none;
-  border-radius: 5px;
-  font-weight: bold;
+  border-radius: 6px;
   cursor: pointer;
-  transition: all 0.3s ease;
 }
 
 .add-btn:hover {
-  background: #f0f0f0;
-  transform: translateY(-2px);
+  background: #f16363;
 }
 
 .expenses-list {
@@ -110,66 +106,35 @@ function deleteExpense(i) {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: white;
-  padding: 12px 15px;
-  margin-bottom: 8px;
-  border-radius: 5px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-  animation: slideIn 0.3s ease;
-}
-
-@keyframes slideIn {
-  from {
-    opacity: 0;
-    transform: translateX(-10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-.expense-item span {
-  color: #333;
-  font-size: 16px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+   color: #080000;
 }
 
 .amount {
-  color: #667eea;
-  font-weight: bold;
-  margin: 0 10px;
+  font-weight: 600;
+  color: #080000;
 }
 
 .delete-btn {
-  background: #ff6b6b;
-  color: white;
+  background: none;
   border: none;
-  border-radius: 50%;
-  width: 30px;
-  height: 30px;
-  font-size: 20px;
+  color: #ef4444;
+  font-size: 18px;
   cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.delete-btn:hover {
-  background: #ff5252;
-  transform: scale(1.1);
 }
 
 .empty-message {
   text-align: center;
-  color: rgba(255, 255, 255, 0.8);
-  padding: 20px;
-  margin: 0;
+  color: #282626;
+  margin: 16px 0;
 }
 
 .total-section {
   margin-top: 16px;
-  padding: 12px;
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 5px;
-  color: white;
   text-align: right;
+  font-weight: 600;
+  color: #333;
 }
+
 </style>
