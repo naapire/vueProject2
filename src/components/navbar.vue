@@ -7,6 +7,8 @@
             <ul class="nav-links">
                 <li><router-link to="/home" :class="{ active: isActive('home') }">Home</router-link></li>
                 <li><router-link to="/about" :class="{ active: isActive('about') }">About</router-link></li>
+                <li><router-link to="/budget" :class="{ active: isActive('budget') }">Budget</router-link></li>
+                <li><router-link to="/gallery" :class="{ active: isActive('gallery') }">Gallery</router-link></li>
                 <li><button @click="logout" class="logout-btn">Logout</button></li>
             </ul>
         </div>

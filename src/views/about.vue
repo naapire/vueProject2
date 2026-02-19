@@ -15,7 +15,7 @@ import Navbar from '../components/navbar.vue'
 <style scoped>
 .about-page {
   min-height: 100vh;
-  background: linear-gradient(135deg, #f5f5f5 0%, #efefef 100%);
+  background: rgb(229, 227, 235);
 }
 
 .about-content {

@@ -43,11 +43,12 @@ function deleteTodo(index) {
 <style scoped>
 .todo-container {
   max-width: 500px;
-  margin: 20px auto;
-  padding: 20px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  border-radius: 10px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  margin: 40px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  font-family: system-ui, sans-serif;
 }
 
 .todo-title {

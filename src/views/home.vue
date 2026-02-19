@@ -5,7 +5,7 @@
     <h1>Welcome to Valley View Restaurant</h1>
     <p>We serve quality food in a comfortable setting.</p>
     <todo />
-    <budget />
+   
   </div>
 </div>  
 </template>
@@ -13,13 +13,13 @@
 <script setup>
 import Navbar from '../components/navbar.vue'
 import todo from '@/components/reactive/todo.vue';
-import budget from '@/components/computed/budget.vue';
+
 </script>
 
 <style scoped>
 .home-page {
   min-height: 100vh;
-  background: linear-gradient(135deg, #f5f5f5 0%, #efefef 100%);
+  background: rgb(229, 227, 235);
 }
 
 .home-content {
